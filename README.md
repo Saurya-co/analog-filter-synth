@@ -236,4 +236,4 @@ This project is for educational purposes.
 
 ## Author
 
-Singh
+Saurabh Singh
