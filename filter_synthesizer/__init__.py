@@ -55,6 +55,12 @@ from .spice import (
     SpiceOptions, generate_spice_netlist, save_spice_netlist,
 )
 
+# GUI (optional - requires tkinter)
+try:
+    from .gui import FilterGUI, launch_gui
+except ImportError:
+    pass
+
 __all__ = [
     "E24", "E96", "get_series", "snap_value", "snap_resistor", "snap_capacitor",
     "format_value", "COMMON_CAP_DECADES", "COMMON_RES_DECADES",
@@ -64,4 +70,5 @@ __all__ = [
     "analyze_sallen_key",
     "compute_tf_response", "generate_bode_data", "plot_bode", "plot_bode_comparison",
     "SpiceOptions", "generate_spice_netlist", "save_spice_netlist",
+    "launch_gui",
 ]

@@ -19,6 +19,7 @@ Textbook filter design gives you exact component values like R = 12.345kΩ and C
 - **Component Snapping**: E24 (5% tolerance) and E96 (1% tolerance) series
 - **Visualization**: Bode plots showing magnitude and phase response
 - **SPICE Output**: Netlists compatible with LTspice and Ngspice
+- **GUI**: Desktop interface with Bode plot display and SPICE viewer
 
 ## Installation
 
@@ -91,6 +92,23 @@ print_deviation_report(report)
 plot_bode_comparison(design, design, 1000)
 save_spice_netlist(design)
 ```
+
+### GUI (Graphical Interface)
+
+```bash
+# Launch the GUI
+filter-synthesizer gui
+
+# Or run directly
+python -m filter_synthesizer gui
+```
+
+The GUI provides:
+- Input fields for filter type, cutoff frequency, order, and capacitor value
+- Real-time Bode plot display (magnitude and phase)
+- Component values panel with ideal vs snapped comparison
+- SPICE netlist viewer with copy/save functionality
+- Save buttons for Bode plot (PNG) and SPICE netlist (.cir)
 
 ## How It Works
 
@@ -185,9 +203,12 @@ ee project 01/
 │   ├── snapping.py              # Commercial value snapping
 │   ├── bode.py                  # Bode plot generation
 │   ├── spice.py                 # SPICE netlist generator
+│   ├── gui.py                   # Tkinter GUI interface
 │   └── cli.py                   # Command-line interface
 ├── tests/                        # Unit tests
 │   └── test_filter_synthesizer.py
+├── examples/                     # Example outputs
+│   └── README.md
 ├── pyproject.toml                # Package configuration
 ├── requirements.txt              # Python dependencies
 └── README.md                     # This file
@@ -236,4 +257,4 @@ This project is for educational purposes.
 
 ## Author
 
-Saurabh Singh
+Singh
