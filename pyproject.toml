@@ -1,0 +1,26 @@
+[project]
+name = "filter-synthesizer"
+version = "0.1.0"
+description = "Automated Analog Filter Synthesis Tool with commercial component snapping"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "numpy>=1.20",
+    "matplotlib>=3.3",
+    "click>=7.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+
+[project.scripts]
+filter-synthesizer = "filter_synthesizer.cli:cli"
+
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
