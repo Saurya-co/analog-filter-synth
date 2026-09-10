@@ -2,6 +2,10 @@
 
 A Python tool for designing analog filters with real-world commercial component values. Built as part of my EE coursework.
 
+# Core Motivation 
+
+I had an experiment in Network and Circuit Theory Lab and Projects (EE2173N/4) in my college IIEST Shibpur in year 2026 . I had an experiment titled "Study of Different Types of Passive Filter Circuits" in it we have to design constant-k or prototype T-section and π-section, Low Pass and High Pass filters and m-derived T-section and π-section, Low Pass and High Pass filters. During experiment i have faced the issue of the deviation.
+
 ## The Problem
 
 Textbook filter design gives you exact component values like R = 12.345kΩ and C = 10nF. But you can't buy those - resistors and capacitors come in standard E24/E96 series values. This tool bridges that gap by:
@@ -257,4 +261,4 @@ This project is for educational purposes.
 
 ## Author
 
-Singh
+Saurabh Singh
