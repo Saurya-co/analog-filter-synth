@@ -36,7 +36,7 @@ Textbook filter design gives you exact component values like R = 12.345kΩ and C
 
 ```bash
 # Clone the repository
-git clone <your-repo-url>
+git clone [<your-repo-url>](https://github.com/Saurya-co/analog-filter-synth)
 cd "ee project 01"
 
 # Install dependencies
