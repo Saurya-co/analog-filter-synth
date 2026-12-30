@@ -36,8 +36,8 @@ Textbook filter design gives you exact component values like R = 12.345kΩ and C
 
 ```bash
 # Clone the repository
-git clone [<your-repo-url>](https://github.com/Saurya-co/analog-filter-synth)
-cd "ee project 01"
+git clone https://github.com/Saurya-co/analog-filter-synth.git
+cd analog-filter-synth
 
 # Install dependencies
 pip install -r requirements.txt
@@ -198,7 +198,7 @@ Performance:
 ## Project Structure
 
 ```
-ee project 01/
+analog-filter-synth/
 ├── filter_synthesizer/           # Main package
 │   ├── __init__.py              # Package exports
 │   ├── __main__.py              # Entry point
@@ -257,7 +257,7 @@ The trade-off is that Q > 0.5 requires a gain stage (K > 1), which we implement 
 
 ## License
 
-This project is for educational purposes.
+This project is licensed under the MIT License. See [LICENSE](LICENSE).
 
 ## Author
 
